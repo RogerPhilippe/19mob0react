@@ -35,5 +35,8 @@
   },
   "devDependencies": {
     "react-test-renderer": "^16.13.1"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3"
   }
 }
